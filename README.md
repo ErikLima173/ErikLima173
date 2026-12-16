@@ -1,7 +1,7 @@
-<img width="100%" src="./assets/banner.svg?v=5" alt="ERIK LIMA, ethical hacker em formação, com o mascote byte, um gatinho preto de moletom e olhos vermelhos" />
+<img width="100%" src="./assets/banner.svg?v=6" alt="ERIK LIMA, ethical hacker em formação" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=E63946&center=true&vCenter=true&width=640&lines=ol%C3%A1%2C+eu+sou+o+Erik+%F0%9F%91%8B;ethical+hacker+em+forma%C3%A7%C3%A3o+%F0%9F%9B%A1%EF%B8%8F;dev+web+%E2%86%92+blue+team+%2F+SOC;ca%C3%A7ando+amea%C3%A7as+em+logs+%F0%9F%94%8D;com+um+gato+de+plant%C3%A3o+%F0%9F%90%BE" alt="olá, eu sou o Erik" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=E63946&center=true&vCenter=true&width=640&lines=ol%C3%A1%2C+eu+sou+o+Erik+%F0%9F%91%8B;ethical+hacker+em+forma%C3%A7%C3%A3o+%F0%9F%9B%A1%EF%B8%8F;dev+web+%E2%86%92+blue+team+%2F+SOC;ca%C3%A7ando+amea%C3%A7as+em+logs+%F0%9F%94%8D;aprendendo+em+p%C3%BAblico+%F0%9F%93%9A" alt="olá, eu sou o Erik" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img width="85%" src="./assets/terminal.svg?v=5" alt="Terminal: quem é o Erik, o que está estudando, uma saída do log-hunter, o objetivo de trabalhar em um SOC e o gatinho byte" />
+  <img width="85%" src="./assets/terminal.svg?v=6" alt="Terminal: quem é o Erik, o que está estudando, os projetos, uma saída do log-hunter e o objetivo de trabalhar em um SOC" />
 </p>
 
 ## 🐱‍💻 sobre
@@ -24,7 +24,6 @@
       <p>Sou dev web: construo aplicações completas, do front-end ao deploy, com JavaScript/TypeScript, Node e Supabase.</p>
       <p>Agora estou migrando para <b>segurança defensiva</b>, com o objetivo de trabalhar em um <b>SOC</b>. Meu lado <i>ethical hacker</i> é este: entender como os ataques funcionam para saber <b>detectar e impedir</b>.</p>
       <p>Este perfil acompanha a transição, com ferramentas, laboratórios e anotações.</p>
-      <p>🐾 E o <b>byte</b>, o gatinho preto de moletom lá do banner, é o mascote: vigia os logs de madrugada.</p>
     </td>
     <td width="38%" align="center">
       <img width="100%" src="https://media.giphy.com/media/P8ef3Dkynk0xLx1h1T/giphy.gif" alt="Gatinho preto digitando no notebook com código verde na tela" />
@@ -42,7 +41,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐾 <a href="https://github.com/ErikLima173/log-hunter">log-hunter</a></h3>
+      <h3>🔎 <a href="https://github.com/ErikLima173/log-hunter">log-hunter</a></h3>
       <p>Ferramenta em Python que lê logs de autenticação do Linux e detecta <b>força bruta</b>, <b>password spraying</b>, <b>login aceito depois de várias falhas</b> e <b>uso sensível de sudo</b>, apontando a técnica do MITRE ATT&CK.</p>
       <img src="https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=E63946" alt="Python" />
       <img src="https://img.shields.io/badge/MITRE_ATT%26CK-0D0D0D?style=flat-square" alt="MITRE ATT&CK" />
@@ -75,7 +74,7 @@
       ✔️ só testo sistemas que são meus ou com <b>autorização por escrito</b><br /><br />
       ✔️ qualquer falha que eu encontrar vai por <b>divulgação responsável</b><br /><br />
       ✔️ aprendo o ataque para <b>construir a defesa</b><br /><br />
-      ✔️ nenhum alerta fica sem resposta (o byte não deixa) 🐾
+      ✔️ documento o que faço, com clareza para quem vier depois
     </td>
   </tr>
 </table>
@@ -210,4 +209,4 @@ Marco cada item conforme avanço. As anotações ficam no [📓 cyber-notes](htt
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:0a0a0a,100:e63946&text=obrigado%20pela%20visita&fontSize=22&fontColor=e6e6e6&fontAlign=50&fontAlignY=72" alt="obrigado pela visita" />
 
-<p align="center"><sub>feito com ☕, 🐾 e curiosidade · estatísticas atualizadas a cada 12h pelo GitHub Actions ⚙️</sub></p>
+<p align="center"><sub>feito com ☕ e curiosidade · estatísticas atualizadas a cada 12h pelo GitHub Actions ⚙️</sub></p>

@@ -17,7 +17,7 @@ def esc(s: str) -> str:
 
 
 def gato(x: float, y: float, s: float = 1.0) -> str:
-    """O mascote: o byte, um gatinho preto de moletom e olhos vermelhos, atrás do notebook."""
+    """O mascote: um gatinho preto de moletom e olhos vermelhos, atrás do notebook."""
     PELO, CONTORNO, MOLETOM, INTERNO = "#0c0c0c", "#2e2e2e", "#1a1a1a", "#4a1218"
 
     def olho(cx: int) -> str:
@@ -89,7 +89,7 @@ def banner():
         op = rnd.choice((.10, .16, .22, .3))
         rain.append(f'<text class="rain" y="{-period}" opacity="{op}" '
                     f'style="animation-duration:{dur:.1f}s;animation-delay:-{rnd.uniform(0, dur):.1f}s">{spans}</text>')
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="erik lima, ethical hacker em formação, com o mascote byte, um gatinho preto de moletom e olhos vermelhos">
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="erik lima, ethical hacker em formação">
 <defs>
   <radialGradient id="glow" cx=".22" cy=".5" r=".6"><stop offset="0" stop-color="{RED}" stop-opacity=".16"/><stop offset="1" stop-color="{RED}" stop-opacity="0"/></radialGradient>
   <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
@@ -140,7 +140,7 @@ def banner():
   <rect width="{W}" height="{H}" fill="{BG}"/>
   <g mask="url(#m)">{"".join(rain)}</g>
   <rect width="{W}" height="{H}" fill="url(#glow)"/>
-  <text x="64" y="70" font-size="16" fill="{DGREY}"><tspan fill="{RED}">erik</tspan>@jarinu:~$ ./apresentar --fofo --sombrio</text>
+  <text x="64" y="70" font-size="16" fill="{DGREY}"><tspan fill="{RED}">erik</tspan>@jarinu:~$ ./apresentar.sh</text>
   <g class="shake">
     <text class="g1" x="60" y="150" font-size="74" font-weight="700" fill="{RED}">ERIK LIMA</text>
     <text class="g2" x="60" y="150" font-size="74" font-weight="700" fill="#3ad7ff">ERIK LIMA</text>
@@ -154,7 +154,6 @@ def banner():
   <rect width="{W}" height="{H}" fill="url(#scan)"/>
   <g transform="translate(1132 54)"><circle r="28" fill="{RED}" opacity=".12" filter="url(#neon)"/><circle r="15" fill="#d9d9d9" mask="url(#crescente)"/></g>
   {gato(990, 120, 1.0)}
-  <text x="1170" y="311" font-size="11" fill="{DGREY}" text-anchor="end">byte · vigia noturno dos logs 🌙</text>
 </g>
 <rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="10" fill="none" stroke="{BORDER}"/>
 </svg>
@@ -170,15 +169,13 @@ def terminal():
         ("cmd", "cat estudando.txt"),
         ("out", [("- ", RED), ("redes: TCP/IP, DNS, HTTP", WHITE), ("   - ", RED), ("linux e linha de comando", WHITE)]),
         ("out", [("- ", RED), ("análise de logs", WHITE), ("            - ", RED), ("MITRE ATT&CK", WHITE)]),
+        ("cmd", "ls ~/projetos"),
+        ("out", [("log-hunter/  cyber-notes/  telao/  controle-financeiro/", RED)]),
         ("cmd", "log-hunter amostras/auth.log"),
         ("out", [(" CRÍTICO ", "#ffffff", RED), (" login aceito depois de várias falhas ", WHITE), ("[T1110, T1078]", DGREY)]),
         ("out", [(" ALTO    ", "#ff5c5c"), (" força bruta em SSH ", WHITE), ("[T1110.001]", DGREY)]),
         ("cmd", "cat objetivo.txt"),
         ("out", [("trabalhar em um SOC, no blue team.", WHITE)]),
-        ("cmd", "cat byte.txt"),
-        ("out", [(" /\\_/\\  ", WHITE), ("byte, gato preto de plantão", GREY)]),
-        ("out", [("( ", WHITE), ("o", RED), (".", WHITE), ("o", RED), (" ) ", WHITE), ("vigia os logs de madrugada", GREY)]),
-        ("out", [(" > ^ <  ", WHITE), ("e não deixa nada passar", GREY)]),
     ]
     TW, LH, TOP = 800, 27, 60
     TH = TOP + LH * (len(lines) + 1) + 4
