@@ -1,80 +1,142 @@
 <img width="100%" src="./assets/banner.svg?v=3" alt="erik lima — dev web, estudando segurança defensiva" />
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2800&pause=1000&color=E63946&center=true&vCenter=true&width=640&lines=ol%C3%A1%2C+eu+sou+o+Erik+%F0%9F%91%8B;dev+web+%E2%86%92+seguran%C3%A7a+defensiva;estudando+para+SOC+%2F+blue+team+%F0%9F%9B%A1%EF%B8%8F;aprendendo+em+p%C3%BAblico+%F0%9F%93%9A" alt="olá, eu sou o Erik" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/erik-lima-90681428a" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0D0D0D?style=for-the-badge&logo=linkedin&logoColor=E63946" alt="LinkedIn" /></a>
+  <a href="https://instagram.com/erik.h.a.lima" target="_blank"><img src="https://img.shields.io/badge/Instagram-0D0D0D?style=for-the-badge&logo=instagram&logoColor=E63946" alt="Instagram" /></a>
   <a href="mailto:erikhenrique173@gmail.com"><img src="https://img.shields.io/badge/E--mail-0D0D0D?style=for-the-badge&logo=gmail&logoColor=E63946" alt="E-mail" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ErikLima173&label=VISITAS&color=e63946&style=for-the-badge" alt="Visitas ao perfil" />
 </p>
 
 <p align="center">
   <img width="80%" src="./assets/terminal.svg?v=3" alt="whoami: dev web estudando segurança defensiva; estudando redes, linux e análise de logs; objetivo: trabalhar em um SOC" />
 </p>
 
-### sobre
+## 🧑‍💻 sobre
 
 Sou dev web: construo aplicações completas, do front-end ao deploy, com JavaScript/TypeScript, Node e Supabase. Agora estou migrando para **segurança defensiva**, com o objetivo de trabalhar em um **SOC**. Este perfil vai acompanhar essa transição, com estudos, laboratórios e anotações.
 
-### o que eu já trago do desenvolvimento
+## 🛠️ o que eu já trago do desenvolvimento
 
-- **Controle de acesso:** no [controle-financeiro](https://github.com/ErikLima173/controle-financeiro), as [regras do Firestore](https://github.com/ErikLima173/controle-financeiro/blob/main/firestore.rules) só deixam ler e gravar os dados de um livro-caixa quem está na lista de e-mails autorizados.
-- **Autenticação:** login com Supabase no [telao](https://github.com/ErikLima173/telao) e com Firebase Auth no controle-financeiro.
-- **Testes automatizados:** o controle-financeiro tem testes, inclusive da sincronização entre dispositivos.
-- **Deploy e infraestrutura:** Vercel, GitHub Pages, Docker e um app desktop com instalador e atualização automática.
+- 🔐 **Controle de acesso:** no [controle-financeiro](https://github.com/ErikLima173/controle-financeiro), as [regras do Firestore](https://github.com/ErikLima173/controle-financeiro/blob/main/firestore.rules) só deixam ler e gravar os dados de um livro-caixa quem está na lista de e-mails autorizados.
+- 🔑 **Autenticação:** login com Supabase no [telao](https://github.com/ErikLima173/telao) e com Firebase Auth no controle-financeiro.
+- 🧪 **Testes automatizados:** o controle-financeiro tem testes, inclusive da sincronização entre dispositivos.
+- 🚀 **Deploy e infraestrutura:** Vercel, GitHub Pages, Docker e um app desktop com instalador e atualização automática.
 
-### trilha de estudos
+## 🗺️ trilha de estudos
 
 Marco cada item conforme avanço e linko as anotações aqui.
-
-**fundamentos**
-- [ ] redes: TCP/IP, DNS, HTTP/HTTPS, portas e protocolos
-- [ ] linux: linha de comando, permissões e logs em `/var/log`
-- [ ] windows: Event Viewer, Sysmon e o básico de Active Directory
-
-**blue team / SOC**
-- [ ] análise de tráfego com Wireshark
-- [ ] home lab com SIEM (Wazuh) coletando logs de Linux e Windows
-- [ ] MITRE ATT&CK: mapear alertas para táticas e técnicas
-- [ ] triagem de alertas e relatório de incidente
-
-**prática e certificação**
-- [ ] trilha SOC Level 1 no TryHackMe
-- [ ] desafios de blue team no CyberDefenders ou LetsDefend
-- [ ] CompTIA Security+
-
-### projetos
 
 <table>
   <tr>
     <td width="33%" valign="top">
-      <b><a href="https://github.com/ErikLima173/telao">telao</a></b>
-      <p>Comunicação no navegador: servidores, amigos, chat, chamadas de voz e transmissão de tela. Tem app desktop com instalador e atualização automática.</p>
-      <code>javascript</code> <code>supabase</code> <code>pwa</code>
-      <p><a href="https://eriklima173.github.io/telao/">abrir →</a></p>
+      <b>🌐 fundamentos</b><br /><br />
+      ☐ redes: TCP/IP, DNS, HTTP/HTTPS<br />
+      ☐ linux: linha de comando, permissões e logs<br />
+      ☐ windows: Event Viewer, Sysmon e Active Directory básico
     </td>
     <td width="33%" valign="top">
-      <b><a href="https://github.com/ErikLima173/controle-financeiro">controle-financeiro</a></b>
-      <p>Livro-caixa da casa: uma aba por pessoa, gráficos e totais do mês. Login por e-mail, sincronização em tempo real, regras de acesso e testes.</p>
-      <code>javascript</code> <code>firebase</code> <code>chart.js</code>
-      <p><a href="https://controle-financeiro-mu-roan.vercel.app">abrir →</a></p>
+      <b>🛡️ blue team / SOC</b><br /><br />
+      ☐ análise de tráfego com Wireshark<br />
+      ☐ home lab com SIEM (Wazuh)<br />
+      ☐ MITRE ATT&CK aplicado a alertas<br />
+      ☐ triagem de alertas e relatório de incidente
     </td>
     <td width="33%" valign="top">
-      <b><a href="https://github.com/ErikLima173/ets-burger">ets-burger</a></b>
-      <p>Landing page de hamburgueria com cardápio e pedido direto pelo WhatsApp.</p>
-      <code>html</code> <code>css</code> <code>javascript</code>
-      <p><a href="https://ets-burger.vercel.app">abrir →</a></p>
+      <b>🎯 prática e certificação</b><br /><br />
+      ☐ trilha SOC Level 1 no TryHackMe<br />
+      ☐ desafios blue team no CyberDefenders ou LetsDefend<br />
+      ☐ CompTIA Security+
     </td>
   </tr>
 </table>
 
-### stack
+## 🚀 projetos
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nodejs,supabase,postgres,firebase,python,docker,git,vercel&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, React, Node.js, Supabase, PostgreSQL, Firebase, Python, Docker, Git, Vercel" />
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📺 <a href="https://github.com/ErikLima173/telao">telao</a></h3>
+      <p>Comunicação no navegador: servidores, amigos, chat, chamadas de voz e transmissão de tela. Tem app desktop com instalador e atualização automática.</p>
+      <img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=E63946" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Supabase-0D0D0D?style=flat-square&logo=supabase&logoColor=E63946" alt="Supabase" />
+      <img src="https://img.shields.io/badge/PWA-0D0D0D?style=flat-square&logo=pwa&logoColor=E63946" alt="PWA" />
+      <br /><br />
+      <a href="https://eriklima173.github.io/telao/"><b>🌐 abrir o app →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💰 <a href="https://github.com/ErikLima173/controle-financeiro">controle-financeiro</a></h3>
+      <p>Livro-caixa da casa: uma aba por pessoa, gráficos e totais do mês. Login por e-mail, sincronização em tempo real, regras de acesso e testes.</p>
+      <img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=E63946" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Firebase-0D0D0D?style=flat-square&logo=firebase&logoColor=E63946" alt="Firebase" />
+      <img src="https://img.shields.io/badge/Chart.js-0D0D0D?style=flat-square&logo=chartdotjs&logoColor=E63946" alt="Chart.js" />
+      <br /><br />
+      <a href="https://controle-financeiro-mu-roan.vercel.app"><b>🌐 ver online →</b></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🍔 <a href="https://github.com/ErikLima173/ets-burger">ets-burger</a></h3>
+      <p>Landing page de hamburgueria com cardápio e pedido direto pelo WhatsApp.</p>
+      <img src="https://img.shields.io/badge/HTML5-0D0D0D?style=flat-square&logo=html5&logoColor=E63946" alt="HTML5" />
+      <img src="https://img.shields.io/badge/CSS3-0D0D0D?style=flat-square&logo=css&logoColor=E63946" alt="CSS3" />
+      <img src="https://img.shields.io/badge/JavaScript-0D0D0D?style=flat-square&logo=javascript&logoColor=E63946" alt="JavaScript" />
+      <br /><br />
+      <a href="https://ets-burger.vercel.app"><b>🌐 ver online →</b></a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧪 <a href="https://github.com/ErikLima173/ErikLima173">este perfil</a></h3>
+      <p>O banner, o terminal e o card de atividade são SVGs gerados por scripts em Python, e o GitHub Actions atualiza as estatísticas a cada 12h.</p>
+      <img src="https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=E63946" alt="Python" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-0D0D0D?style=flat-square&logo=githubactions&logoColor=E63946" alt="GitHub Actions" />
+      <img src="https://img.shields.io/badge/SVG-0D0D0D?style=flat-square&logo=svg&logoColor=E63946" alt="SVG" />
+    </td>
+  </tr>
+</table>
+
+## 🧰 stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,ts,html,css,react,nodejs,supabase&theme=dark" alt="JavaScript, TypeScript, HTML, CSS, React, Node.js, Supabase" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=postgres,firebase,python,docker,git,github,vercel&theme=dark" alt="PostgreSQL, Firebase, Python, Docker, Git, GitHub, Vercel" />
 </p>
 
-### atividade
+## 📊 estatísticas
 
-<img width="100%" src="./assets/stats.svg" alt="Atividade no GitHub: contribuições, commits, sequência e linguagens" />
+<p align="center">
+  <img width="100%" src="./assets/stats.svg" alt="Atividade no GitHub: contribuições, commits, sequência e linguagens" />
+</p>
 
-<img width="100%" src="https://raw.githubusercontent.com/ErikLima173/ErikLima173/output/snake.svg" alt="Contribuições do último ano" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ErikLima173&theme=dark&hide_border=true&background=0A0A0A&ring=E63946&fire=E63946&currStreakLabel=E63946&sideLabels=8A8A8A&sideNums=E6E6E6&currStreakNum=E6E6E6&dates=4A4A4A&stroke=222222&locale=pt_BR" alt="Sequência de contribuições" />
+</p>
 
-<sub>O banner, o terminal e as estatísticas são gerados por scripts deste repositório. As estatísticas são atualizadas a cada 12h pelo GitHub Actions.</sub>
+## 🏆 troféus
+
+<p align="center">
+  <img src="https://github-trophies.vercel.app/?username=ErikLima173&theme=gruvbox&no-frame=true&column=7&margin-w=6&row=1" alt="Troféus do GitHub" />
+</p>
+
+## 🧊 contribuições em 3D
+
+<p align="center">
+  <img width="100%" src="./profile-3d-contrib/profile-erik.svg" alt="Gráfico 3D de contribuições" />
+</p>
+
+## 🐍 cobrinha das contribuições
+
+<p align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/ErikLima173/ErikLima173/output/snake.svg" alt="Cobrinha comendo as contribuições do último ano" />
+</p>
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Frase do dia" />
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0a0a0a,100:e63946" alt="" />
+
+<p align="center"><sub>Estatísticas atualizadas a cada 12h pelo GitHub Actions ⚙️</sub></p>

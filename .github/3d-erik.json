@@ -1,0 +1,19 @@
+{
+  "type": "normal",
+  "fileName": "profile-erik.svg",
+  "backgroundColor": "#0a0a0a",
+  "foregroundColor": "#e6e6e6",
+  "strongColor": "#e63946",
+  "weakColor": "#8a8a8a",
+  "radarColor": "#e63946",
+  "growingAnimation": true,
+  "contribColors": ["#161616", "#3a1418", "#6b1c24", "#a8252f", "#e63946"],
+  "l10n": {
+    "commit": "Commits",
+    "repo": "Repos",
+    "review": "Revisões",
+    "pullreq": "PRs",
+    "issue": "Issues",
+    "contrib": "contribuições"
+  }
+}
