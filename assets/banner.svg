@@ -1,12 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="erik lima — dev web estudando segurança defensiva">
-<style>
-  text { font-family: 'Fira Code','JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace; }
-  .cur { animation: blink 1.1s steps(1) infinite; }
-  @keyframes blink { 50% { opacity: 0 } }
-</style>
-<rect x=".5" y=".5" width="1199" height="219" rx="8" fill="#0a0a0a" stroke="#222222"/>
-<text x="64" y="70" font-size="16" fill="#4a4a4a">~/erik-lima</text>
-<text x="60" y="140" font-size="64" font-weight="700" fill="#e6e6e6">erik lima</text>
-<rect class="cur" x="420" y="96" width="30" height="50" fill="#e63946"/>
-<text x="64" y="180" font-size="18" fill="#8a8a8a">dev web <tspan fill="#e63946">→</tspan> segurança defensiva</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="erik lima — dev web estudando segurança defensiva">
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1c1c1c"/></pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".35" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".25"/>
+  </linearGradient>
+  <mask id="m"><rect x="600" y="0" width="600" height="260" fill="url(#fade)"/></mask>
+  <clipPath id="r"><rect width="1200" height="260" rx="8"/></clipPath>
+  <style>
+    text { font-family: 'Fira Code','JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace; }
+    .cur { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    .hex { animation: up 24s linear infinite; }
+    @keyframes up { to { transform: translateY(-160px) } }
+    .line { animation: grow 1.2s ease-out .3s both; transform-box: fill-box; transform-origin: left; }
+    @keyframes grow { from { transform: scaleX(0) } to { transform: scaleX(1) } }
+  </style>
+</defs>
+<g clip-path="url(#r)">
+  <rect width="1200" height="260" fill="#0a0a0a"/>
+  <rect width="1200" height="260" fill="url(#dots)"/>
+  <g mask="url(#m)"><g class="hex" fill="#3a1418" font-size="14"><text x="640" y="24">a5 f9 bb 7d d0 00 b2 03 4c e7 4e e8 71 63 26 01 e8 4a a0 c5 32 c5 63 9c</text><text x="640" y="44">3d 8d c2 c0 02 57 e9 f0 28 41 62 e5 6c 89 d0 66 b8 bd 8b 94 27 6e ea fc</text><text x="640" y="64">70 f1 d0 34 b0 3c de 97 f2 55 83 df ab 9b 26 92 21 a4 4e 98 58 8c 58 f7</text><text x="640" y="84">99 02 3d a4 26 26 ef 22 bd 91 26 0f ab 45 6f e3 d8 6a 4f 62 97 d8 98 2e</text><text x="640" y="104">38 fd dc 95 4e 0c dd 75 97 85 cc b1 ef 80 ca 52 21 fd 6d 39 33 e7 d7 e8</text><text x="640" y="124">f6 36 82 39 86 81 74 33 64 3f e2 39 b4 f8 3e 5c f9 17 05 d7 a2 1a df 86</text><text x="640" y="144">e7 2d 32 58 cd d1 62 16 37 77 52 5b b6 88 4e 87 20 a5 2f 7e 45 3e 3d 91</text><text x="640" y="164">7a bc b9 c6 09 3d c9 55 37 3a 06 bd 79 7d b3 55 ab cb 7c e3 cb b4 53 9f</text><text x="640" y="184">a5 f9 bb 7d d0 00 b2 03 4c e7 4e e8 71 63 26 01 e8 4a a0 c5 32 c5 63 9c</text><text x="640" y="204">3d 8d c2 c0 02 57 e9 f0 28 41 62 e5 6c 89 d0 66 b8 bd 8b 94 27 6e ea fc</text><text x="640" y="224">70 f1 d0 34 b0 3c de 97 f2 55 83 df ab 9b 26 92 21 a4 4e 98 58 8c 58 f7</text><text x="640" y="244">99 02 3d a4 26 26 ef 22 bd 91 26 0f ab 45 6f e3 d8 6a 4f 62 97 d8 98 2e</text><text x="640" y="264">38 fd dc 95 4e 0c dd 75 97 85 cc b1 ef 80 ca 52 21 fd 6d 39 33 e7 d7 e8</text><text x="640" y="284">f6 36 82 39 86 81 74 33 64 3f e2 39 b4 f8 3e 5c f9 17 05 d7 a2 1a df 86</text><text x="640" y="304">e7 2d 32 58 cd d1 62 16 37 77 52 5b b6 88 4e 87 20 a5 2f 7e 45 3e 3d 91</text><text x="640" y="324">7a bc b9 c6 09 3d c9 55 37 3a 06 bd 79 7d b3 55 ab cb 7c e3 cb b4 53 9f</text><text x="640" y="344">a5 f9 bb 7d d0 00 b2 03 4c e7 4e e8 71 63 26 01 e8 4a a0 c5 32 c5 63 9c</text><text x="640" y="364">3d 8d c2 c0 02 57 e9 f0 28 41 62 e5 6c 89 d0 66 b8 bd 8b 94 27 6e ea fc</text><text x="640" y="384">70 f1 d0 34 b0 3c de 97 f2 55 83 df ab 9b 26 92 21 a4 4e 98 58 8c 58 f7</text><text x="640" y="404">99 02 3d a4 26 26 ef 22 bd 91 26 0f ab 45 6f e3 d8 6a 4f 62 97 d8 98 2e</text><text x="640" y="424">38 fd dc 95 4e 0c dd 75 97 85 cc b1 ef 80 ca 52 21 fd 6d 39 33 e7 d7 e8</text><text x="640" y="444">f6 36 82 39 86 81 74 33 64 3f e2 39 b4 f8 3e 5c f9 17 05 d7 a2 1a df 86</text></g></g>
+  <text x="64" y="72" font-size="16" fill="#4a4a4a">~/erik-lima</text>
+  <text x="60" y="142" font-size="66" font-weight="700" fill="#e6e6e6">erik lima</text>
+  <rect class="cur" x="424" y="96" width="30" height="52" fill="#e63946"/>
+  <rect class="line" x="64" y="164" width="120" height="2" fill="#e63946"/>
+  <text x="64" y="198" font-size="19" fill="#8a8a8a">dev web <tspan fill="#e63946">→</tspan> segurança defensiva</text>
+  <text x="64" y="226" font-size="14" fill="#4a4a4a">jarinu/sp · brasil   ·   foco: blue team / SOC</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="259" rx="8" fill="none" stroke="#222222"/>
 </svg>

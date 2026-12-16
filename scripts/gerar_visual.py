@@ -17,18 +17,42 @@ def esc(s: str) -> str:
 
 
 def banner():
-    W, H = 1200, 220
+    import random
+    rnd = random.Random(173)
+    W, H = 1200, 260
+    rows = [" ".join(f"{rnd.randrange(256):02x}" for _ in range(24)) for _ in range(8)]
+    # 8 linhas únicas repetidas: o deslocamento de 8 linhas fecha o loop sem salto
+    hexdump = "".join(f'<text x="640" y="{24 + i * 20}">{rows[i % 8]}</text>' for i in range(22))
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="erik lima — dev web estudando segurança defensiva">
-<style>
-  text {{ font-family: {FONT}; }}
-  .cur {{ animation: blink 1.1s steps(1) infinite; }}
-  @keyframes blink {{ 50% {{ opacity: 0 }} }}
-</style>
-<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="8" fill="{BG}" stroke="{BORDER}"/>
-<text x="64" y="70" font-size="16" fill="{DGREY}">~/erik-lima</text>
-<text x="60" y="140" font-size="64" font-weight="700" fill="{WHITE}">erik lima</text>
-<rect class="cur" x="420" y="96" width="30" height="50" fill="{RED}"/>
-<text x="64" y="180" font-size="18" fill="{GREY}">dev web <tspan fill="{RED}">→</tspan> segurança defensiva</text>
+<defs>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#1c1c1c"/></pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".35" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".25"/>
+  </linearGradient>
+  <mask id="m"><rect x="600" y="0" width="{W - 600}" height="{H}" fill="url(#fade)"/></mask>
+  <clipPath id="r"><rect width="{W}" height="{H}" rx="8"/></clipPath>
+  <style>
+    text {{ font-family: {FONT}; }}
+    .cur {{ animation: blink 1.1s steps(1) infinite; }}
+    @keyframes blink {{ 50% {{ opacity: 0 }} }}
+    .hex {{ animation: up 24s linear infinite; }}
+    @keyframes up {{ to {{ transform: translateY(-160px) }} }}
+    .line {{ animation: grow 1.2s ease-out .3s both; transform-box: fill-box; transform-origin: left; }}
+    @keyframes grow {{ from {{ transform: scaleX(0) }} to {{ transform: scaleX(1) }} }}
+  </style>
+</defs>
+<g clip-path="url(#r)">
+  <rect width="{W}" height="{H}" fill="{BG}"/>
+  <rect width="{W}" height="{H}" fill="url(#dots)"/>
+  <g mask="url(#m)"><g class="hex" fill="#3a1418" font-size="14">{hexdump}</g></g>
+  <text x="64" y="72" font-size="16" fill="{DGREY}">~/erik-lima</text>
+  <text x="60" y="142" font-size="66" font-weight="700" fill="{WHITE}">erik lima</text>
+  <rect class="cur" x="424" y="96" width="30" height="52" fill="{RED}"/>
+  <rect class="line" x="64" y="164" width="120" height="2" fill="{RED}"/>
+  <text x="64" y="198" font-size="19" fill="{GREY}">dev web <tspan fill="{RED}">→</tspan> segurança defensiva</text>
+  <text x="64" y="226" font-size="14" fill="{DGREY}">jarinu/sp · brasil   ·   foco: blue team / SOC</text>
+</g>
+<rect x=".5" y=".5" width="{W - 1}" height="{H - 1}" rx="8" fill="none" stroke="{BORDER}"/>
 </svg>
 '''
     (OUT / "banner.svg").write_text(svg, encoding="utf-8")
