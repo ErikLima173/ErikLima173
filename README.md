@@ -46,7 +46,7 @@
       <p>Ferramenta em Python que lê logs de autenticação do Linux e detecta <b>força bruta</b>, <b>password spraying</b>, <b>login aceito depois de várias falhas</b> e <b>uso sensível de sudo</b>, apontando a técnica do MITRE ATT&CK.</p>
       <img src="https://img.shields.io/badge/Python-0D0D0D?style=flat-square&logo=python&logoColor=E63946" alt="Python" />
       <img src="https://img.shields.io/badge/MITRE_ATT%26CK-0D0D0D?style=flat-square" alt="MITRE ATT&CK" />
-      <img src="https://img.shields.io/badge/testes-9_passando-0D0D0D?style=flat-square&logo=githubactions&logoColor=E63946" alt="9 testes passando" />
+      <a href="https://github.com/ErikLima173/log-hunter/actions/workflows/testes.yml"><img src="https://github.com/ErikLima173/log-hunter/actions/workflows/testes.yml/badge.svg" alt="testes do log-hunter" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>📓 <a href="https://github.com/ErikLima173/cyber-notes">cyber-notes</a></h3>
