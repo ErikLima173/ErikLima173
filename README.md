@@ -16,7 +16,7 @@
   <img width="85%" src="./assets/terminal.svg?v=6" alt="Terminal: quem é o Erik, o que está estudando, os projetos, uma saída do log-hunter e o objetivo de trabalhar em um SOC" />
 </p>
 
-## 🐱‍💻 sobre
+## 🧑‍💻 sobre
 
 <table>
   <tr>
