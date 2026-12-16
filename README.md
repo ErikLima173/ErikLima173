@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/banner.svg" alt="erik lima — analista SOC // blue team" />
+  <img width="100%" src="./assets/banner.svg?v=soc1" alt="erik lima — analista SOC // blue team" />
 </p>
 
 <p align="center">
@@ -14,13 +14,13 @@
 </p>
 
 <p align="center">
-  <img width="80%" src="./assets/terminal.svg" alt="Terminal: quem é o Erik" />
+  <img width="80%" src="./assets/terminal.svg?v=soc1" alt="Terminal: quem é o Erik" />
 </p>
 
 ## `> ./soc-monitor --live`
 
 <p align="center">
-  <img width="100%" src="./assets/soc-monitor.svg" alt="Painel SOC simulado com feed de eventos, alertas, tráfego e MITRE ATT&CK" />
+  <img width="100%" src="./assets/soc-monitor.svg?v=soc1" alt="Painel SOC simulado com feed de eventos, alertas, tráfego e MITRE ATT&CK" />
 </p>
 
 <p align="center"><sub>Painel ilustrativo — os eventos são simulados, com IPs reservados para documentação.</sub></p>
@@ -29,9 +29,9 @@
 
 ```ini
 [perfil]
-funcao   = Analista SOC (N1) em formação
-time     = Blue Team
-foco     = monitoramento · triagem de alertas · resposta a incidentes
+funcao = Analista SOC N1 (em formação)
+time   = Blue Team
+foco   = triagem de alertas e resposta
 ```
 
 **SIEM e monitoramento**<br />
@@ -72,12 +72,12 @@ foco     = monitoramento · triagem de alertas · resposta a incidentes
 ## `> tail roadmap.log`
 
 ```log
-[2026-12] [ATIVO]    redes: TCP/IP, DNS, HTTP e análise de pacotes
-[2026-12] [ATIVO]    linux e windows: logs de sistema, Sysmon, Event Viewer
-[ PRÓX. ] [FILA]     SIEM na prática: home lab com Wazuh + Splunk
-[ PRÓX. ] [FILA]     MITRE ATT&CK, regras Sigma e YARA
-[ PRÓX. ] [FILA]     resposta a incidentes e threat hunting
-[  META ] [ALVO]     certificação: CompTIA Security+ / BTL1
+[ATIVO] redes: TCP/IP, DNS, HTTP e pacotes
+[ATIVO] logs de sistema: Sysmon, Event Viewer
+[FILA ] home lab de SIEM: Wazuh + Splunk
+[FILA ] MITRE ATT&CK, regras Sigma e YARA
+[FILA ] resposta a incidentes e threat hunting
+[META ] Security+ / BTL1
 ```
 
 ## `> ls -la ~/projetos`
@@ -123,5 +123,5 @@ foco     = monitoramento · triagem de alertas · resposta a incidentes
 </p>
 
 <p align="center">
-  <img width="100%" src="./assets/footer.svg" alt="[ EOF ] conexão encerrada" />
+  <img width="100%" src="./assets/footer.svg?v=soc1" alt="[ EOF ] conexão encerrada" />
 </p>
