@@ -1,6 +1,6 @@
-"""Gera assets/stats.svg com dados reais do GitHub (roda no GitHub Actions a cada 12h).
+"""Generates assets/stats.svg from real GitHub data (runs on GitHub Actions every 12h).
 
-Uso: GITHUB_TOKEN=... python scripts/stats.py <usuario>
+Usage: GITHUB_TOKEN=... python scripts/stats.py <user>
 """
 import datetime as dt
 import json
@@ -57,7 +57,7 @@ def streaks(days):
         longest = max(longest, cur)
     current = 0
     items = counts[:]
-    if items and items[-1][1] == 0:  # hoje ainda sem contribuição não quebra a sequência
+    if items and items[-1][1] == 0:  # no contribution yet today does not break the streak
         items = items[:-1]
     for _, c in reversed(items):
         if not c:
@@ -79,7 +79,7 @@ def render(u):
     stars = sum(n["stargazerCount"] for n in repos["nodes"])
     langs = {}
     for n in repos["nodes"]:
-        if n["name"].lower() == USER.lower():  # o repositório do próprio perfil não conta
+        if n["name"].lower() == USER.lower():  # the profile repository itself does not count
             continue
         for e in n["languages"]["edges"]:
             langs[e["node"]["name"]] = langs.get(e["node"]["name"], 0) + e["size"]
@@ -89,12 +89,12 @@ def render(u):
 
     W, H = 1000, 326
     kpis = [
-        ("CONTRIBUIÇÕES (12M)", cal["totalContributions"]),
+        ("CONTRIBUTIONS (12M)", cal["totalContributions"]),
         ("COMMITS (12M)", cc["totalCommitContributions"]),
         ("PULL REQUESTS", cc["totalPullRequestContributions"]),
-        ("REPOSITÓRIOS", repos["totalCount"]),
-        ("SEQUÊNCIA ATUAL", f"{cur} d"),
-        ("MAIOR SEQUÊNCIA", f"{longest} d"),
+        ("REPOSITORIES", repos["totalCount"]),
+        ("CURRENT STREAK", f"{cur} d"),
+        ("LONGEST STREAK", f"{longest} d"),
     ]
     kp = []
     for i, (lbl, val) in enumerate(kpis):
@@ -107,7 +107,7 @@ def render(u):
         )
 
     LX = 620
-    lg = [f'<text x="{LX}" y="70" fill="{GREY}" font-size="11" letter-spacing="1">LINGUAGENS — REPOS PÚBLICOS</text>']
+    lg = [f'<text x="{LX}" y="70" fill="{GREY}" font-size="11" letter-spacing="1">LANGUAGES — PUBLIC REPOS</text>']
     for i, (name, size) in enumerate(top):
         pct = size / total * 100
         y = 92 + i * 22
@@ -119,7 +119,7 @@ def render(u):
             f'<text x="{LX + 362}" y="{y + 10}" fill="{GREY}" font-size="12" text-anchor="end">{pct:.1f}%</text>'
         )
 
-    # atividade semanal
+    # weekly activity
     BX, BY, BW, BH = 18, 234, 964, 70
     mx = max(weekly) or 1
     step = BW / len(weekly)
@@ -129,8 +129,8 @@ def render(u):
         col = DGREY if v == 0 else (RED if v >= mx * 0.6 else "#8f1d27")
         bars.append(f'<rect class="w" x="{BX + i * step + 1:.1f}" y="{BY + BH - h:.1f}" width="{step - 3:.1f}" height="{h:.1f}" fill="{col}" style="animation-delay:{i * 0.015:.2f}s"/>')
 
-    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))).strftime("%d/%m/%Y %H:%M")
-    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="Relatório de atividade no GitHub de {USER}">
+    now = dt.datetime.now(dt.timezone(dt.timedelta(hours=-3))).strftime("%b %d, %Y %H:%M") + " UTC-3"
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="GitHub activity report for {USER}">
 <defs>
   <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".3"/></pattern>
   <clipPath id="r"><rect width="{W}" height="{H}" rx="10"/></clipPath>
@@ -150,12 +150,12 @@ def render(u):
   <rect width="{W}" height="{H}" fill="{BG}"/>
   <rect width="{W}" height="36" fill="#101010"/>
   
-  <text x="18" y="23" fill="{WHITE}" font-weight="700">atividade no github // {esc(USER)}</text>
-  <text x="{W - 16}" y="23" fill="{GREY}" text-anchor="end">atualizado {now} <tspan class="blink" fill="{RED}">●</tspan></text>
+  <text x="18" y="23" fill="{WHITE}" font-weight="700">github activity // {esc(USER)}</text>
+  <text x="{W - 16}" y="23" fill="{GREY}" text-anchor="end">updated {now} <tspan class="blink" fill="{RED}">●</tspan></text>
   {''.join(kp)}
   {''.join(lg)}
-  <text x="{BX}" y="{BY - 10}" fill="{GREY}" font-size="11" letter-spacing="1">ATIVIDADE SEMANAL — ÚLTIMAS 52 SEMANAS</text>
-  <text x="{BX + BW}" y="{BY - 10}" fill="{DGREY}" font-size="11" text-anchor="end">★ {stars}  ·  seguidores {u["followers"]["totalCount"]}</text>
+  <text x="{BX}" y="{BY - 10}" fill="{GREY}" font-size="11" letter-spacing="1">WEEKLY ACTIVITY — LAST 52 WEEKS</text>
+  <text x="{BX + BW}" y="{BY - 10}" fill="{DGREY}" font-size="11" text-anchor="end">★ {stars}  ·  followers {u["followers"]["totalCount"]}</text>
   {''.join(bars)}
   <line x1="{BX}" x2="{BX + BW}" y1="{BY + BH + 1}" y2="{BY + BH + 1}" stroke="{BORDER}"/>
 

@@ -1,23 +1,23 @@
-name: Atualizar estatísticas
+name: Update stats
 
 on:
   schedule:
-    - cron: "0 */12 * * *" # a cada 12 horas
+    - cron: "0 */12 * * *" # every 12 hours
   workflow_dispatch:
   push:
     branches: [main]
-    paths: [".github/workflows/perfil.yml", ".github/3d-erik.json", "scripts/stats.py"]
+    paths: [".github/workflows/profile.yml", ".github/3d-erik.json", "scripts/stats.py"]
 
 permissions:
   contents: write
 
 concurrency:
-  group: perfil
+  group: profile
   cancel-in-progress: false
 
 jobs:
-  cobrinha:
-    name: Gráfico de contribuições
+  snake:
+    name: Contribution snake
     runs-on: ubuntu-latest
     steps:
       - uses: Platane/snk@v3
@@ -35,12 +35,12 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   stats:
-    name: Card de atividade
+    name: Activity card and 3D graph
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Gerar card
+      - name: Build the activity card
         run: python3 scripts/stats.py "${{ github.repository_owner }}"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -51,10 +51,10 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/3d-erik.json
 
-      - name: Salvar
+      - name: Save
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets/stats.svg profile-3d-contrib/
-          git diff --staged --quiet || git commit -m "chore: atualiza estatísticas e gráfico 3D"
+          git diff --staged --quiet || git commit -m "chore: update stats and 3D graph"
           git push origin HEAD:main

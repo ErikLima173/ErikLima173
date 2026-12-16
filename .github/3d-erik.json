@@ -11,9 +11,9 @@
   "l10n": {
     "commit": "Commits",
     "repo": "Repos",
-    "review": "Revisões",
+    "review": "Reviews",
     "pullreq": "PRs",
     "issue": "Issues",
-    "contrib": "contribuições"
+    "contrib": "contributions"
   }
 }
