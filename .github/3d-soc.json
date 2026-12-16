@@ -1,0 +1,19 @@
+{
+  "type": "normal",
+  "fileName": "profile-soc.svg",
+  "backgroundColor": "#050505",
+  "foregroundColor": "#e8e8e8",
+  "strongColor": "#ff2a2a",
+  "weakColor": "#7a7a7a",
+  "radarColor": "#ff2a2a",
+  "growingAnimation": true,
+  "contribColors": ["#161616", "#4a0a0a", "#8b0000", "#cc1515", "#ff2a2a"],
+  "l10n": {
+    "commit": "Commits",
+    "repo": "Repos",
+    "review": "Revisões",
+    "pullreq": "PRs",
+    "issue": "Issues",
+    "contrib": "contribuições"
+  }
+}

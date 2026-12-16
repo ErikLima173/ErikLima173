@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="90" viewBox="0 0 1200 90" role="img" aria-label="fim da transmissão">
+<style>
+  text { font-family: 'Fira Code','JetBrains Mono','Cascadia Code',Consolas,'Courier New',monospace; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0 } }
+  .g { animation: g 3.5s steps(1) infinite; }
+  @keyframes g { 0%,90% { transform: translateX(0) } 91% { transform: translateX(-10px) } 94% { transform: translateX(6px) } 97%,100% { transform: translateX(0) } }
+</style>
+<rect width="1200" height="90" fill="#050505" rx="10"/>
+<line class="g" x1="40" x2="1160" y1="26" y2="26" stroke="#ff2a2a" stroke-width="2"/>
+<line x1="40" x2="1160" y1="30" y2="30" stroke="#8b0000" stroke-width="1"/>
+<text x="600" y="62" text-anchor="middle" font-size="16" fill="#7a7a7a"><tspan fill="#ff2a2a">[ EOF ]</tspan>  conexão encerrada. continue monitorando<tspan class="blink" fill="#ff2a2a">_</tspan></text>
+</svg>
