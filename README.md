@@ -1,4 +1,4 @@
-<img width="100%" src="./assets/banner.svg?v=4" alt="ERIK LIMA, ethical hacker em formação, com o mascote byte, um gatinho de moletom" />
+<img width="100%" src="./assets/banner.svg?v=5" alt="ERIK LIMA, ethical hacker em formação, com o mascote byte, um gatinho preto de moletom e olhos vermelhos" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2600&pause=900&color=E63946&center=true&vCenter=true&width=640&lines=ol%C3%A1%2C+eu+sou+o+Erik+%F0%9F%91%8B;ethical+hacker+em+forma%C3%A7%C3%A3o+%F0%9F%9B%A1%EF%B8%8F;dev+web+%E2%86%92+blue+team+%2F+SOC;ca%C3%A7ando+amea%C3%A7as+em+logs+%F0%9F%94%8D;com+um+gato+de+plant%C3%A3o+%F0%9F%90%BE" alt="olá, eu sou o Erik" />
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img width="85%" src="./assets/terminal.svg?v=4" alt="Terminal: quem é o Erik, o que está estudando, uma saída do log-hunter, o objetivo de trabalhar em um SOC e o gatinho byte" />
+  <img width="85%" src="./assets/terminal.svg?v=5" alt="Terminal: quem é o Erik, o que está estudando, uma saída do log-hunter, o objetivo de trabalhar em um SOC e o gatinho byte" />
 </p>
 
 ## 🐱‍💻 sobre
@@ -24,7 +24,7 @@
       <p>Sou dev web: construo aplicações completas, do front-end ao deploy, com JavaScript/TypeScript, Node e Supabase.</p>
       <p>Agora estou migrando para <b>segurança defensiva</b>, com o objetivo de trabalhar em um <b>SOC</b>. Meu lado <i>ethical hacker</i> é este: entender como os ataques funcionam para saber <b>detectar e impedir</b>.</p>
       <p>Este perfil acompanha a transição, com ferramentas, laboratórios e anotações.</p>
-      <p>🐾 E o <b>byte</b>, o gatinho de moletom lá do banner, é o mascote: fica de plantão nos logs.</p>
+      <p>🐾 E o <b>byte</b>, o gatinho preto de moletom lá do banner, é o mascote: vigia os logs de madrugada.</p>
     </td>
     <td width="38%" align="center">
       <img width="100%" src="https://media.giphy.com/media/P8ef3Dkynk0xLx1h1T/giphy.gif" alt="Gatinho preto digitando no notebook com código verde na tela" />
@@ -75,7 +75,7 @@
       ✔️ só testo sistemas que são meus ou com <b>autorização por escrito</b><br /><br />
       ✔️ qualquer falha que eu encontrar vai por <b>divulgação responsável</b><br /><br />
       ✔️ aprendo o ataque para <b>construir a defesa</b><br /><br />
-      ✔️ e sempre faço carinho no byte depois de um alerta 🐾
+      ✔️ nenhum alerta fica sem resposta (o byte não deixa) 🐾
     </td>
   </tr>
 </table>
